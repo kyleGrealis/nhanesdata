@@ -6,6 +6,8 @@ status](https://www.r-pkg.org/badges/version/nhanesdata)](https://CRAN.R-project
 downloads](https://cranlogs.r-pkg.org/badges/nhanesdata)](https://cran.r-project.org/package=nhanesdata)
 [![CRAN
 downloads](https://cranlogs.r-pkg.org/badges/grand-total/nhanesdata)](https://cran.r-project.org/package=nhanesdata)
+[![Dataset
+downloads](https://img.shields.io/endpoint?url=https://nhanes.kylegrealis.com/badge)](https://shiny.kylegrealis.com/r2-dashboard/)
 
 The National Health and Nutrition Examination Survey (NHANES) is one of
 the most comprehensive public health datasets available, spanning over
