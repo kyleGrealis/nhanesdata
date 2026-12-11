@@ -9,6 +9,7 @@
 [![CRAN status](https://www.r-pkg.org/badges/version/nhanesdata)](https://CRAN.R-project.org/package=nhanesdata)
 [![CRAN downloads](https://cranlogs.r-pkg.org/badges/nhanesdata)](https://cran.r-project.org/package=nhanesdata)
 [![CRAN downloads](https://cranlogs.r-pkg.org/badges/grand-total/nhanesdata)](https://cran.r-project.org/package=nhanesdata)
+[![Dataset downloads](https://img.shields.io/endpoint?url=https://nhanes.kylegrealis.com/badge)](https://shiny.kylegrealis.com/r2-dashboard/)
 <!-- badges: end -->
 
 The National Health and Nutrition Examination Survey (NHANES) is one of the most comprehensive public health datasets available, spanning over two decades of U.S. health data. But working with it has been frustrating. If you've tried using NHANES before, you've likely hit two major problems: (1) CDC server reliability issues that break reproducible research, and (2) cycle suffix confusion, where finding `DEMO`, `DEMO_B`, `DEMO_C`, all the way through `DEMO_L` makes data discovery a scavenger hunt.
