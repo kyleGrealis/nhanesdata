@@ -73,4 +73,4 @@ library(nhanesA)
 demo_k <- nhanesA::nhanes("P_DEMO")
 ```
 
-Note that the CDC uses a `P_` prefix (rather than the `_K` suffix) for some of these pre-pandemic tables. Consult the CDC documentation linked above for the correct table names.
+Note that the CDC uses a `P_` prefix (rather than the `_K` suffix) for these 2017-March 2020 pre-pandemic tables. **Do not combine `P_` pre-pandemic files with the 2017-2018 (`_J`) cycle from this package**: the CDC folded all 9,254 participants from 2017-2018 into the `P_` pre-pandemic release under newly assigned `SEQN` identifiers, so merging `DEMO_J` and `P_DEMO` will silently double-count those participants and bypass standard duplicate-ID checks. Consult the CDC documentation linked above for table names and weighting guidance.
