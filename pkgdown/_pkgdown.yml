@@ -1,7 +1,7 @@
 url: https://www.kylegrealis.com/nhanesdata/
 
 development:
-  mode: auto
+  mode: release
 
 code:
   run_dont_test: false
@@ -50,7 +50,7 @@ home:
 
           [![CRAN status](https://www.r-pkg.org/badges/version/nhanesdata)](https://CRAN.R-project.org/package=nhanesdata)
 
-          [![CRAN downloads](https://cranlogs.r-pkg.org/badges/nhanesdata)](https://cran.r-project.org/package=nhanesdata)
+          [![CRAN downloads](https://cranlogs.r-pkg.org/badges/nhanesdata)](https://cranlogs.r-pkg.org/package=nhanesdata)
 
 navbar:
   structure:
